@@ -1,0 +1,123 @@
+{
+  "alpha_scan": [
+    {
+      "alpha": 1.0,
+      "kappa1": 0.05,
+      "N": 31,
+      "Gamma_x_liouvillian_gap": 0.0022776178910978023,
+      "Gamma_z_mesolve": 0.004001122041962544,
+      "Gamma_x_theory": 0.0067667641618306355,
+      "Gamma_z_theory": 0.05
+    },
+    {
+      "alpha": 1.2,
+      "kappa1": 0.05,
+      "N": 33,
+      "Gamma_x_liouvillian_gap": 0.0006562121971144185,
+      "Gamma_z_mesolve": 0.0708354197548352,
+      "Gamma_x_theory": 0.004041702924057628,
+      "Gamma_z_theory": 0.072
+    },
+    {
+      "alpha": 1.4,
+      "kappa1": 0.05,
+      "N": 36,
+      "Gamma_x_liouvillian_gap": 0.00014990046583304107,
+      "Gamma_z_mesolve": 0.16379466679629934,
+      "Gamma_x_theory": 0.001944427284948289,
+      "Gamma_z_theory": 0.09799999999999999
+    },
+    {
+      "alpha": 1.6,
+      "kappa1": 0.05,
+      "N": 40,
+      "Gamma_x_liouvillian_gap": 3.018150351631575e-05,
+      "Gamma_z_mesolve": 0.24170216515391926,
+      "Gamma_x_theory": 0.0007649309305607602,
+      "Gamma_z_theory": 0.12800000000000003
+    },
+    {
+      "alpha": 1.8,
+      "kappa1": 0.05,
+      "N": 44,
+      "Gamma_x_liouvillian_gap": 5.893418119670997e-06,
+      "Gamma_z_mesolve": 0.3174944941747407,
+      "Gamma_x_theory": 0.00024847733005056304,
+      "Gamma_z_theory": 0.16200000000000003
+    },
+    {
+      "alpha": 2.0,
+      "kappa1": 0.05,
+      "N": 49,
+      "Gamma_x_liouvillian_gap": 1.1236305788671264e-06,
+      "Gamma_z_mesolve": 0.39628626972588216,
+      "Gamma_x_theory": 6.709252558050238e-05,
+      "Gamma_z_theory": 0.2
+    },
+    {
+      "alpha": 2.2,
+      "kappa1": 0.05,
+      "N": 54,
+      "Gamma_x_liouvillian_gap": 1.9785941089072863e-07,
+      "Gamma_z_mesolve": 0.48110619057744874,
+      "Gamma_x_theory": 1.513020391350648e-05,
+      "Gamma_z_theory": 0.24200000000000005
+    }
+  ],
+  "kappa1_scan": [
+    {
+      "alpha": 1.6,
+      "kappa1": 0.01,
+      "N": 40,
+      "Gamma_x_liouvillian_gap": 2.636170082124472e-06,
+      "Gamma_z_mesolve": 0.04898506381621199,
+      "Gamma_x_theory": 0.00015298618611215203,
+      "Gamma_z_theory": 0.025600000000000005
+    },
+    {
+      "alpha": 1.6,
+      "kappa1": 0.02,
+      "N": 40,
+      "Gamma_x_liouvillian_gap": 6.9212874365007336e-06,
+      "Gamma_z_mesolve": 0.09765046164906532,
+      "Gamma_x_theory": 0.00030597237222430406,
+      "Gamma_z_theory": 0.05120000000000001
+    },
+    {
+      "alpha": 1.6,
+      "kappa1": 0.04,
+      "N": 40,
+      "Gamma_x_liouvillian_gap": 2.0642431083461665e-05,
+      "Gamma_z_mesolve": 0.19401171888727006,
+      "Gamma_x_theory": 0.0006119447444486081,
+      "Gamma_z_theory": 0.10240000000000002
+    },
+    {
+      "alpha": 1.6,
+      "kappa1": 0.08,
+      "N": 40,
+      "Gamma_x_liouvillian_gap": 7.01391179179128e-05,
+      "Gamma_z_mesolve": 0.3823887936113799,
+      "Gamma_x_theory": 0.0012238894888972163,
+      "Gamma_z_theory": 0.20480000000000004
+    },
+    {
+      "alpha": 1.6,
+      "kappa1": 0.16,
+      "N": 40,
+      "Gamma_x_liouvillian_gap": 0.0002692593659239273,
+      "Gamma_z_mesolve": 0.7434223493553288,
+      "Gamma_x_theory": 0.0024477789777944325,
+      "Gamma_z_theory": 0.4096000000000001
+    },
+    {
+      "alpha": 1.6,
+      "kappa1": 0.32,
+      "N": 40,
+      "Gamma_x_liouvillian_gap": 0.0011671498001177313,
+      "Gamma_z_mesolve": 1.4165683764190604,
+      "Gamma_x_theory": 0.004895557955588865,
+      "Gamma_z_theory": 0.8192000000000002
+    }
+  ]
+}
